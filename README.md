@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Yasin. 👋
 
 <!--
 **yasin-git-hub/yasin-git-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
